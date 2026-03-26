@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="frame">
+        <!-- display start -->
+        <div>
+            <textarea class="display" id="result" placeholder="Type here..."></textarea>
+
+        </div>
+        <!-- display end -->
+
+        <!-- buttons start -->
+         <div class="grid">
+            <button class="grid-item" onclick="display(1)">1</button>
+            <button class="grid-item" onclick="display(2)">2</button>
+            <button class="grid-item" onclick="display(3)">3</button>
+            <button class="grid-item" onclick="display(4)">4</button>
+            <button class="grid-item" onclick="display(5)">5</button>
+            <button class="grid-item" onclick="display(6)">6</button>
+            <button class="grid-item" onclick="display(7)">7</button>
+            <button class="grid-item" onclick="display(8)">8</button>
+            <button class="grid-item" onclick="display(9)">9</button>
+            <button class="grid-item" onclick="display(0)">0</button>
+            <button class="grid-item" onclick="removelast()">Backspace</button>
+            <button class="grid-item" onclick="display('-')">-</button>
+            <button class="grid-item" onclick="display('+')">+</button>
+            <button class="grid-item" onclick="display('!')">!</button>
+            <button class="grid-item" onclick="display('@')">@</button>
+            <button class="grid-item" onclick="display('#')">#</button>
+            <button class="grid-item" onclick="display('$')">$</button>
+            <button class="grid-item" onclick="display('%')">%</button>
+            <button class="grid-item" onclick="display('^')">^</button>
+            <button class="grid-item" onclick="display('&')">&</button>
+            <button class="grid-item" onclick="display('*')">*</button>
+            <button class="grid-item" onclick="display(',')">,</button>
+            <button class="grid-item" onclick="display('@rdquo;')">"</button>
+            <button class="grid-item" onclick="capital()">Caps Lock</button>
+            <button class="grid-item" onclick="display('q')">Q</button>
+            <button class="grid-item" onclick="display('w')">W</button>
+            <button class="grid-item" onclick="display('e')">E</button>
+            <button class="grid-item" onclick="display('r')">R</button>
+            <button class="grid-item" onclick="display('t')">T</button>
+            <button class="grid-item" onclick="display('y')">Y</button>
+            <button class="grid-item" onclick="display('u')">U</button>
+            <button class="grid-item" onclick="display('i')">I</button>
+            <button class="grid-item" onclick="display('o')">O</button>
+            <button class="grid-item" onclick="display('p')">P</button>
+            <button class="grid-item" onclick="doublespace()">Tab</button>
+            <button class="grid-item" onclick="display('a')">A</button>
+            <button class="grid-item" onclick="display('s')">S</button>
+            <button class="grid-item" onclick="display('d')">D</button>
+            <button class="grid-item" onclick="display('f')">F</button>
+            <button class="grid-item" onclick="display('g')">G</button>
+            <button class="grid-item" onclick="display('h')">H</button>
+            <button class="grid-item" onclick="display('j')">J</button>
+            <button class="grid-item" onclick="display('k')">K</button>
+            <button class="grid-item" onclick="display('l')">L</button>
+            <button class="grid-item" onclick="nextLine()">Enter</button>
+            <button class="grid-item" onclick="display('z')">Z</button>
+            <button class="grid-item" onclick="display('x')">X</button>
+            <button class="grid-item" onclick="display('c')">C</button>
+            <button class="grid-item" onclick="space()">Space</button>
+            <button class="grid-item" onclick="display('v')">V</button>
+            <button class="grid-item" onclick="display('b')">B</button>
+            <button class="grid-item" onclick="display('n')">N</button>
+            <button class="grid-item" onclick="display('m')">M</button>
+            <button class="grid-item" onclick="display('.')">.</button>
+         </div>
+    </div>
+
+</body>
+<script src="./keyboard.js"></script>
+
+</html>
